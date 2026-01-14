@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Environment files - NEVER commit
+.env
+.env.*
+!.env.example
+
+# Secrets
+*.pem
+*.key
+*.p12
+credentials.json
+secrets.json
+service-account*.json
+
+# Build outputs
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE
+.idea/
+.vscode/settings.json
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Knowledge base data (may contain sensitive info)
+knowledge-base/documents/*
+knowledge-base/embeddings/*
+!knowledge-base/**/.gitkeep
